@@ -51,14 +51,85 @@ La experiencia consiste en la realización de dos circuitos utilizando un arduin
 
 El programa utilizado para encender el led es el siguiente:
 
+// the setup function runs once when you press reset or power the board
+
+void setup() {
+
+  // initialize digital pin LED_BUILTIN as an output.
+
+  pinMode(13, OUTPUT);
+
+}
+
+// the loop function runs over and over again forever
+
+void loop() {
+
+  for (int i=1;i<10;i++) {
+
+    digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
+
+    delay(100*i);                       // wait for a second
+
+    digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
+
+    delay(100*i);    // wait for a second
+
+}
+
+
+
+A continuación se presenta una figura el circuito 1.
 
 ![Circuito 1](https://thumbs.subefotos.com/9152c7fc430f0a078e63147f02659282o.jpg)
+
+
+
+2. **Circuito 2:** Este circuito se realizó conectando mediante un cable el pin 13 a las conexiones positivas del protoboard y el output a las conexiones negativas del protoboard. Posteriormente, se conectó una resistencia eléctrica, un led y un potenciómetro, finalmente con otro cable se cerró el circuito. Con el potenciómetro se podía variar la intensidad del led.
+
+El programa utilizado es el siguiente:
+
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+
+  // initialize digital pin LED_BUILTIN as an output.
+
+  pinMode(13, OUTPUT);
+
+}
+
+// the loop function runs over and over again forever
+
+void loop() {
+
+  for (int i=1;i<10;i++) {
+
+    digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
+
+    delay(100*i);                       // wait for a second
+
+    digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
+
+    _delay(100*i);    // wait for a second_
+
+}
+
+A continuación, se presenta una figura del circuito 2. 
+
+
 
 ![Circuito 2](https://thumbs.subefotos.com/c8589a8af98b465795103837f0819f7co.jpg)
 
 
+## VI. Análisis de los programas
+El análisis se dividirá en dos partes, ya que en la experiencia se realizarón 2 programas, uno con la finalidad de encender y apagar y led, mientras que el segundo cambia la duración de encendido del led.
 
-## VI. Preguntas
+1. **Programa 1:**
+
+2. **Programa 2:** En el inicio del programa se puede apreciar como se le señala al arduino que entregue energía al pin 13, el cual fue la fuente de voltaje del led. Luego, se inició un ciclo for con el cual se hizo variar el tiempo de encendido del led, al ciclo for se le añadió un contador, el cual hace que cada vez que se encienda el led el valor de i aumente en 1, ese valor de i posteriormente se multiplica a 100, el cual es el tiempo del led en milisegundos, haciendo que este sea cada vez mayor hasta un máximo de i=10.
+
+## VII. Preguntas
 1. ¿Qué es un Led?
 
 Es una fuente de luz constituida por un material semiconductor dotado de dos terminales. Se trata de un diodo de unión p-n, que emite luz cuando está activado. Consta principalmente de cuatro partes.
