@@ -54,7 +54,7 @@ El programa utilizado para encender el led es el siguiente:
 
 ![Circuito 1](https://thumbs.subefotos.com/9152c7fc430f0a078e63147f02659282o.jpg)
 
-![Circuito 2](https://ibb.co/hY8jY4Y)
+![Circuito 2](https://thumbs.subefotos.com/c8589a8af98b465795103837f0819f7co.jpg)
 
 
 
