@@ -6,6 +6,8 @@ Rut: 18.934.434-1
 
 Fecha de entrega: Viernes, 11 de Octubre.
 
+Grupo: L-1.
+
 
 
 
@@ -46,3 +48,22 @@ Familizar al alumno con la utilización de arduino y su respectiva programación
 La experiencia consiste en la realización de dos circuitos utilizando un arduino UNO, en ambos circuitos se debe encender un led, pero para el primero se utilizó una resistencia constante y para el segundo caso se utilizó un potenciómetro. 
 
 1. **Circuito 1:** Este circuito se realizó conectando el pin 
+
+![Circuito 1](https://thumbs.subefotos.com/b47947bcf9621d128bf72bafd6300ba1o.jpg)
+
+
+
+## VI. Preguntas
+1. ¿Qué es un Led?
+
+Es una fuente de luz constituida por un material semiconductor dotado de dos terminales. Se trata de un diodo de unión p-n, que emite luz cuando está activado. Consta principalmente de cuatro partes.
+* Material emisor semiconductor, montado en un chip-reflector. Este material determina el color de la luz.
+* Los postes conductores (cátodo y ánodo).
+* El cable conductor que une los dos polos.
+* Un lente que protege al material emisor del LED y determina el haz de la luz. Éstos poseen polaridad (siendo el ánodo el terminal positivo y el cátodo el terminal negativo), por lo que funcionan únicamente al ser polarizados en directo.
+
+2. ¿Cómo funciona un led?
+
+Cuando la electricidad pasa a través de un diodo, los átomos de uno de los materiales (contenido en un chip-reflector) son excitados a un mayor nivel. Los átomos en el primer material retienen mucha energía y requieren liberarla. Esta energía libera electrones al segundo material dentro del chip-reflector y, durante esta liberación, se produce la luz.
+
+En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
