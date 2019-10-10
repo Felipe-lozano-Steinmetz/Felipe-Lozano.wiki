@@ -52,7 +52,9 @@ La experiencia consiste en la realización de dos circuitos utilizando un arduin
 El programa utilizado para encender el led es el siguiente:
 
 
-![Circuito 1](https://thumbs.subefotos.com/b47947bcf9621d128bf72bafd6300ba1o.jpg)
+![Circuito 1](https://ibb.co/Y2BcxF6)
+
+![Circuito 2](https://ibb.co/hY8jY4Y)
 
 
 
