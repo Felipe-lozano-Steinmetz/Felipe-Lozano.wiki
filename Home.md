@@ -47,7 +47,10 @@ Familizar al alumno con la utilización de arduino y su respectiva programación
 ## V. Metodología experimental
 La experiencia consiste en la realización de dos circuitos utilizando un arduino UNO, en ambos circuitos se debe encender un led, pero para el primero se utilizó una resistencia constante y para el segundo caso se utilizó un potenciómetro. 
 
-1. **Circuito 1:** Este circuito se realizó conectando el pin 
+1. **Circuito 1:** Este circuito se realizó conectando mediante un cable el pin 13 a las conexiones positivas del protoboard y el output a las conexiones negativas del protoboard. Posteriormente, se conectó una resistencia eléctrica y un led, finalmente con otro cable se cerró el circuito. 
+
+El programa utilizado para encender el led es el siguiente:
+
 
 ![Circuito 1](https://thumbs.subefotos.com/b47947bcf9621d128bf72bafd6300ba1o.jpg)
 
