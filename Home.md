@@ -49,36 +49,6 @@ La experiencia consiste en la realización de dos circuitos utilizando un arduin
 
 1. **Circuito 1:** Este circuito se realizó conectando mediante un cable el pin 13 a las conexiones positivas del protoboard y el output a las conexiones negativas del protoboard. Posteriormente, se conectó una resistencia eléctrica y un led, finalmente con otro cable se cerró el circuito. 
 
-El programa utilizado para encender el led es el siguiente:
-
-// the setup function runs once when you press reset or power the board
-
-void setup() {
-
-  // initialize digital pin LED_BUILTIN as an output.
-
-  pinMode(13, OUTPUT);
-
-}
-
-// the loop function runs over and over again forever
-
-void loop() {
-
-  for (int i=1;i<10;i++) {
-
-    digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
-
-    delay(100*i);                       // wait for a second
-
-    digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
-
-    delay(100*i);    // wait for a second
-
-}
-
-
-
 A continuación se presenta una figura el circuito 1.
 
 ![Circuito 1](https://thumbs.subefotos.com/9152c7fc430f0a078e63147f02659282o.jpg)
@@ -87,8 +57,11 @@ A continuación se presenta una figura el circuito 1.
 
 2. **Circuito 2:** Este circuito se realizó conectando mediante un cable el pin 13 a las conexiones positivas del protoboard y el output a las conexiones negativas del protoboard. Posteriormente, se conectó una resistencia eléctrica, un led y un potenciómetro, finalmente con otro cable se cerró el circuito. Con el potenciómetro se podía variar la intensidad del led.
 
-El programa utilizado es el siguiente:
+A continuación, se presenta una figura del circuito 2. 
 
+![Circuito 2](https://thumbs.subefotos.com/c8589a8af98b465795103837f0819f7co.jpg)
+
+**Programa utilizado**: El programa utilizado se presenta a continuación, posteriormente en el apartado de análisis del programa se comentará como funciona.
 
 // the setup function runs once when you press reset or power the board
 void setup() {
@@ -115,19 +88,9 @@ void loop() {
 
 }
 
-A continuación, se presenta una figura del circuito 2. 
+## VI. Análisis del programa
 
-
-
-![Circuito 2](https://thumbs.subefotos.com/c8589a8af98b465795103837f0819f7co.jpg)
-
-
-## VI. Análisis de los programas
-El análisis se dividirá en dos partes, ya que en la experiencia se realizarón 2 programas, uno con la finalidad de encender y apagar y led, mientras que el segundo cambia la duración de encendido del led.
-
-1. **Programa 1:**
-
-2. **Programa 2:** En el inicio del programa se puede apreciar como se le señala al arduino que entregue energía al pin 13, el cual fue la fuente de voltaje del led. Luego, se inició un ciclo for con el cual se hizo variar el tiempo de encendido del led, al ciclo for se le añadió un contador, el cual hace que cada vez que se encienda el led el valor de i aumente en 1, ese valor de i posteriormente se multiplica a 100, el cual es el tiempo del led en milisegundos, haciendo que este sea cada vez mayor hasta un máximo de i=10.
+En el inicio del programa se puede apreciar como se le señala al arduino que entregue energía al pin 13, el cual fue la fuente de voltaje del led. Luego, se inició un ciclo for con el cual se hizo variar el tiempo de encendido del led, al ciclo for se le añadió un contador, el cual hace que cada vez que se encienda el led, el valor de i aumente en 1, ese valor de i posteriormente se multiplica a 100, el cual es el tiempo del led en milisegundos, haciendo que este sea cada vez mayor hasta un máximo de i=10. Por lo que en términos simples el programa hace que el led tenga un retraso de 100 milisegundos, luego de 200 y así sucesivamente hasta alcanzar un retraso de 1 segundo.
 
 ## VII. Preguntas
 1. ¿Qué es un Led?
@@ -143,3 +106,7 @@ Es una fuente de luz constituida por un material semiconductor dotado de dos ter
 Cuando la electricidad pasa a través de un diodo, los átomos de uno de los materiales (contenido en un chip-reflector) son excitados a un mayor nivel. Los átomos en el primer material retienen mucha energía y requieren liberarla. Esta energía libera electrones al segundo material dentro del chip-reflector y, durante esta liberación, se produce la luz.
 
 En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
+
+
+## Conclusiones
+Se completaron todos los objetivos de la experiencia, logrando que el arduino encienda un led utilizando una resistencia y un potenciómetro, además se explicó el funcionamiento del programa utilizado en la experiencia. Por último se comentó que es un led y como funciona.
