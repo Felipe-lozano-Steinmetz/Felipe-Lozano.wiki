@@ -108,5 +108,5 @@ Cuando la electricidad pasa a través de un diodo, los átomos de uno de los mat
 En otras palabras, la electroluminiscencia se da cuando, estimulados por un diferencial de voltaje, las cargas eléctricas negativas (electrones) y las cargas eléctricas positivas, al combinarse entre sí, dan como resultado la liberación de energía en forma de fotones.
 
 
-## Conclusiones
+## VIII. Conclusiones
 Se completaron todos los objetivos de la experiencia, logrando que el arduino encienda un led utilizando una resistencia y un potenciómetro, además se explicó el funcionamiento del programa utilizado en la experiencia. Por último se comentó que es un led y como funciona.
